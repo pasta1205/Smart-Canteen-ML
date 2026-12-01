@@ -119,7 +119,7 @@ Smart-Canteen-ML/
 |-- package_versions.json
 |
 |-- data/
-|   `-- canteen_daily_item_records.csv   # Include only if sharing is permitted
+|   `-- canteen_daily_item_records.csv
 |
 |-- models/
 |   |-- demand_linear_regression.joblib
@@ -129,12 +129,7 @@ Smart-Canteen-ML/
 |   `-- waste_risk_selected_logistic.joblib
 |
 |-- notebooks/
-|   `-- 01_model_development.ipynb
-|
-`-- screenshots/
-    |-- dashboard.png
-    |-- demand_prediction.png
-    `-- waste_risk_prediction.png
+    `-- 01_model_development.ipynb
 ```
 
 The application uses the full-feature Linear Regression and full-feature Balanced Logistic Regression bundles. The other model files are retained for comparison and experimentation.
@@ -266,8 +261,8 @@ The notebook was originally developed in Google Colab and contains Colab-specifi
 
 ## Team
 
-- **Partha Sarathi Samanta**
-- **Shreeya Paul**
+- **Partha Sarathi Samanta (SIC- 24BCSI60; Roll No.:66)**
+- **Shreeya Paul (SIC- 24BCSH13; Roll No.:39)**
 
 ## Responsible use and limitations
 
